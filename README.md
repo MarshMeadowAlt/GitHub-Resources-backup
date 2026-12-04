@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/GitHub-Resources](https://github.com/MarshMeadow/GitHub-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # GitHub-Resources
 
 GitHub tips, Actions, Pages, Markdown, profile READMEs, badges, and templates.
